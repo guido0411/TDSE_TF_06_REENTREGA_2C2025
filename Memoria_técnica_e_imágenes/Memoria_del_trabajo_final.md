@@ -322,7 +322,7 @@ A través de esta interfaz el usuario puede:
 La comunicación se implementa mediante un protocolo simple de intercambio de mensajes, permitiendo la integración con aplicaciones. La aplicación utilizada como interfaz para la comunicación fue *Tera Term*.
 
 
-Del mismo modo que para el sensor, sistema y actuador, se desarrolló una máquina de estados para esta tarea, la cual se observa en la figura 3.5
+Del mismo modo que para el sensor, sistema y actuador, se desarrolló una máquina de estados para esta tarea, la cual se observa en la figura 3.7
 
 <p align="center">
 <img alt="adc" src="img\statechart_uart.png">
@@ -344,6 +344,7 @@ Por otro lado, una vez modularizado el proyecto, se realizaron pruebas del corre
 
 A medida que se realizaban los ensayos, se fueron descartando aspectos de la propuesta inicial. Primordialmente, esto se debía a la dificultad de implementación. Se concluyó este proyecto con una escala mucho menor de lo que se planificó en un primer momento pero sin perder la idea principal.
 
+El siguiente enlace corresponde al video demostrativo: https://drive.google.com/file/d/1j-XIoYjvWfRUsszIJ60Q8fMfMqbrGg2t/view?usp=sharing
 
 
 
