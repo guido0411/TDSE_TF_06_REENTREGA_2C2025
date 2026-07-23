@@ -96,4 +96,4 @@ Este proyecto busca innovar en la manera de calentar agua. Cuando se busca una p
 - Mínimo 2 modos: NORMAL, SETUP
 - Comunicación I2C/SPI para sensores
 - Colas/estructuras para comunicación entre módulos
->>>>>>> 2d5fdec (first commit)
+
